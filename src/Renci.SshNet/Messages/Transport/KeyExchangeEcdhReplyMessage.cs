@@ -1,7 +1,7 @@
 ﻿namespace Renci.SshNet.Messages.Transport
 {
     /// <summary>
-    /// Represents SSH_MSG_KEXECDH_REPLY message.
+    /// Represents SSH_MSG_KEX_ECDH_REPLY message.
     /// </summary>
     public class KeyExchangeEcdhReplyMessage : Message
     {

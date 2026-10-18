@@ -3,7 +3,7 @@
 namespace Renci.SshNet.Messages.Transport
 {
     /// <summary>
-    /// Represents SSH_MSG_KEXECDH_INIT message.
+    /// Represents SSH_MSG_KEX_ECDH_INIT message.
     /// </summary>
     internal sealed class KeyExchangeEcdhInitMessage : Message, IKeyExchangedAllowed
     {
